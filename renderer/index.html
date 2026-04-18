@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="ZIMS Lite — College Management System for student records, grades, fees, and reports." />
+  <title>ZIMS Lite — College Management System</title>
+
+  <!-- Preconnect for Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+
+  <!-- Icons (Lucide) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       LOGIN SCREEN
+  ═══════════════════════════════════════════════════════════════ -->
+  <section id="login-screen" role="main" aria-label="Sign in to ZIMS Lite" style="display:none;">
+    <div class="login-card">
+      <div class="login-card__logo">
+        <div class="login-card__logo-icon">E</div>
+        <div class="login-card__app-name">EDUCORE LITE</div>
+        <div class="login-card__tagline">Enterprise Resource Planning (ERP) System</div>
+      </div>
+
+      <p class="login-card__title">Sign in to your account</p>
+
+      <div id="login-error" class="login-card__error" role="alert"></div>
+
+      <form id="login-form" novalidate autocomplete="on">
+        <div class="form-group">
+          <label class="form-label form-label--required" for="login-username">Username</label>
+          <input id="login-username" class="form-control" type="text" placeholder="Enter your username"
+            autocomplete="username" required />
+        </div>
+
+        <div class="form-group" style="margin-bottom:24px;">
+          <label class="form-label form-label--required" for="login-password">Password</label>
+          <input id="login-password" class="form-control" type="password" placeholder="Enter your password"
+            autocomplete="current-password" required />
+        </div>
+
+        <button id="login-submit" type="submit" class="btn btn--primary btn--block btn--lg">
+          Sign In
+        </button>
+      </form>
+
+      <p style="margin-top:20px; font-size:11px; color:var(--text-muted); text-align:center;">
+        <!-- Default: <span class="mono">admin</span> / <span class="mono">admin123</span> -->
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       APP SHELL
+  ═══════════════════════════════════════════════════════════════ -->
+  <div id="app-shell" style="display:none;">
+
+    <!-- ── Sidebar ─────────────────────────────────────────────── -->
+    <nav id="sidebar" class="sidebar" role="navigation" aria-label="Main navigation">
+      <div class="topbar__left">
+        <div class="topbar__user" id="topbar-user-block" title="My Account" data-page="profile">
+          <div class="topbar__avatar" id="topbar-avatar">??</div>
+          <div class="topbar__user-info">
+            <span class="topbar__user-name" id="topbar-user-name">—</span>
+            <span class="topbar__user-role" id="topbar-user-role">—</span>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Nav items -->
+      <div class="sidebar__nav">
+        <span class="sidebar__section-label">Overview</span>
+
+        <a class="sidebar__nav-item sidebar__nav-item--active" href="#dashboard" data-page="dashboard"
+          id="nav-dashboard" aria-label="Dashboard" title="Dashboard">
+          <i class="sidebar__nav-item__icon" data-lucide="layout-dashboard"></i>
+          <span class="sidebar__nav-item__label">Dashboard</span>
+        </a>
+
+        <span class="sidebar__section-label">Academics</span>
+
+        <a class="sidebar__nav-item" href="#students" data-page="students" id="nav-students" aria-label="Students"
+          title="Students">
+          <i class="sidebar__nav-item__icon" data-lucide="users"></i>
+          <span class="sidebar__nav-item__label">Students</span>
+        </a>
+
+        <a class="sidebar__nav-item" href="#courses" data-page="courses" id="nav-courses" aria-label="Units"
+          title="Units">
+          <i class="sidebar__nav-item__icon" data-lucide="book-open"></i>
+          <span class="sidebar__nav-item__label">Units</span>
+        </a>
+
+        <a class="sidebar__nav-item" href="#grades" data-page="grades" id="nav-grades" aria-label="Grades"
+          title="Grades">
+          <i class="sidebar__nav-item__icon" data-lucide="file-check-2"></i>
+          <span class="sidebar__nav-item__label">Grades</span>
+        </a>
+
+        <span class="sidebar__section-label">Finance</span>
+
+        <a class="sidebar__nav-item" href="#fees" data-page="fees" id="nav-fees" aria-label="Fee Management"
+          title="Fee Management">
+          <i class="sidebar__nav-item__icon" data-lucide="banknote"></i>
+          <span class="sidebar__nav-item__label">Fees</span>
+        </a>
+
+        <span class="sidebar__section-label">Reports</span>
+
+        <a class="sidebar__nav-item" href="#reports" data-page="reports" id="nav-reports" aria-label="Reports"
+          title="Reports">
+          <i class="sidebar__nav-item__icon" data-lucide="file-text"></i>
+          <span class="sidebar__nav-item__label">Reports</span>
+        </a>
+
+        <div class="admin-only">
+          <span class="sidebar__section-label">System</span>
+          <a class="sidebar__nav-item" href="#users" data-page="users" id="nav-users" aria-label="Users and Security"
+            title="User Accounts">
+            <i class="sidebar__nav-item__icon" data-lucide="shield-check"></i>
+            <span class="sidebar__nav-item__label">User Accounts</span>
+          </a>
+        </div>
+
+        <!-- Lecturer-only: My Teaching Units (shown/hidden by applyRoleRestrictions) -->
+        <a class="sidebar__nav-item" href="#lecturer" data-page="lecturer" id="nav-lecturer"
+          aria-label="My Teaching Units" title="My Teaching Units">
+          <i class="sidebar__nav-item__icon" data-lucide="presentation"></i>
+          <span class="sidebar__nav-item__label">My Units</span>
+        </a>
+      </div>
+
+      <!-- Footer / Collapse -->
+      <div class="sidebar__footer">
+        <button id="sidebar-collapse-btn" class="sidebar__collapse-btn" aria-label="Collapse sidebar" type="button">
+          <i data-lucide="panel-left-close" style="width:16px; flex-shrink:0;"></i>
+          <span id="sidebar-collapse-label">Collapse</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ── Topbar ──────────────────────────────────────────────── -->
+    <header id="topbar" class="topbar" role="banner">
+      <div class="topbar__right" style="padding: 0; height: 100%;">
+        <button id="logout-btn" class="topbar__logout-btn" type="button" aria-label="Sign out">
+          <i data-lucide="log-out"></i>
+          <span>Sign Out</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ── Main content ────────────────────────────────────────── -->
+    <main id="main-content" class="main-content" role="main">
+      <!-- Page modules inject content here -->
+    </main>
+
+  </div>
+
+  <!-- ── App bootstrap (ES module) ─────────────────────────────── -->
+  <script type="module" src="js/app.js"></script>
+
+</body>
+
+</html>

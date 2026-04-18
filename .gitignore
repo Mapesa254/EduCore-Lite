@@ -1,0 +1,23 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+backend/educore.db
+
+# Node
+node_modules/
+electron/node_modules/
+electron/dist/
+electron/.npm/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Developer tools
+.vscode/
+.idea/
+*.swp
+*.log
+
+

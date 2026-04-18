@@ -1,0 +1,30 @@
+{
+  "name": "educore-lite",
+  "version": "1.0.0",
+  "description": "educore Lite — College Management System",
+  "main": "main.js",
+  "scripts": {
+    "start":   "electron .",
+    "dev":     "electron . --dev",
+    "package": "electron-builder --win --dir"
+  },
+  "author": "educore Development Team",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "^30.0.0"
+  },
+  "devDependencies": {
+    "electron-builder": "^24.0.0"
+  },
+  "build": {
+    "appId": "com.educore.lite",
+    "productName": "educore Lite",
+    "files": ["main.js", "preload.js", "../renderer/**/*"],
+    "win": {
+      "target": "nsis",
+      "icon": "../renderer/assets/icon.ico"
+    }
+  }
+}
+
+
