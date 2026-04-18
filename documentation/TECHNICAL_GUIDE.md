@@ -1,4 +1,4 @@
-# educore Lite: Technical Architecture Guide
+# Educore Lite: Technical Architecture Guide
 
 ## 1. System Architecture Overview
 
@@ -75,6 +75,7 @@ The application is built for ease of distribution:
 
 ---
 
-Developed for **educore Academy**. Proprietary and Confidential.
+Developed by **Benjamin Mapesa** as a learning project exploring Electron desktop application development and Flask backend architecture.
+
 
 

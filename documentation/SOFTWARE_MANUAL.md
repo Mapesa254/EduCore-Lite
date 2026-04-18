@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-educore Lite is a comprehensive College Management System designed to handle student admissions, academic progress tracking, fee management, and reporting. This manual provides a detailed walkthrough of all software modules and functionality.
+Educore Lite is a comprehensive College Management System designed to handle student admissions, academic progress tracking, fee management, and reporting. This manual provides a detailed walkthrough of all software modules and functionality.
 
 ---
 
@@ -17,37 +17,37 @@ The application features a sleek, sidebar-driven navigation layout:
 
 ## 3. Core Modules & Functionality
 
-### 💼 Dashboard
+### i) Dashboard
 - **Real-time Stats**: Instantly see how many students are active, graduated, or deferred.
 - **Financial Pulse**: Track total expected fees vs. payments collected.
 - **Quick Links**: Access frequently used reports directly from the dashboard.
 
-### 🎓 Student Management
+### ii) Student Management
 The core of educore Lite focuses on the lifecycle of a student:
 - **Admission**: Capture full student biodata (Name, DOB, Gender, Phone, Email).
 - **Programs**: Link students to academic programs (e.g., BSc IT, Diploma in Accounting).
 - **Status Tracking**: Transition students from **Active** to **Deferred** (temporary leave) or **Graduated**.
 - **Search**: Advanced filtering by registration number or name.
 
-### 📚 Academic Hub (Courses & Programs)
+### iv) Academic Hub (Courses & Programs)
 - **Course Catalog**: Register courses with unique codes, titles, and credit weights (e.g., CS101 - Intro to CS, 3 Credits).
 - **Programs**: Group related courses into educational programs.
 - **Academic Hierarchy**: Track course offerings by Year and Semester.
 
-### 📝 Examination & Grading
+### v) Examination & Grading
 - **Lecturer Portal**: Dedicated interface for lecturers to enter student marks.
 - **Standard Grading**: Supports a standard 4.0 GPA scale (A, B, C, D, E).
 - **Marks Breakdown**: Split entry for CAT (Continuous Assessment Test) and Final Exams.
 - **Automated Calculations**: The system automatically calculates total marks and assigns grades based on pre-defined thresholds.
 
-### 💰 Finance & Fee Management
+### vi) Finance & Fee Management
 Robust financial tracking for college operations:
 - **Fee Structures**: Define amount due for each student per semester.
 - **Payment Recording**: Log payments with date, amount, and method (Cash, Bank, M-Pesa).
 - **Balance Tracking**: Automated balance calculations showing current arrears.
 - **Transaction History**: Full audit trail of all payments made by a student.
 
-### 📊 Reporting Engine
+### vii) Reporting Engine
 Generate high-fidelity PDF documents using the ReportLab engine:
 - **Student Transcripts**: Official academic record for a student with GPA calculation.
 - **Class Lists**: List of students enrolled in a specific course for the academic year.
@@ -78,6 +78,6 @@ educore Lite implements strict **Role-Based Access Control**:
 
 ---
 
-Developed for **educore Academy**. Proprietary and Confidential.
+Developed by **Benjamin Mapesa** as a learning project exploring Electron desktop application development and Flask backend architecture.
 
 

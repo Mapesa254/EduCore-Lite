@@ -1,6 +1,27 @@
 # Educore Lite: College Management System
 
-Educore Lite is a high-performance, modern ERP solution for small to medium-sized colleges. It leverages an Electron desktop shell, a Python Flask backend, and a local SQLite database to provide a seamless, secure, and robust management experience.
+This is my practice project built to learn **Electron for Desktop Applications** and **Flask Backend Development**. This is a functional ERP system for managing college operations, demonstrating key concepts in full-stack development.
+
+## What I've Implemented
+
+- **Desktop Application** using Electron with IPC communication between main and renderer processes
+- **RESTful API Backend** with Flask, featuring CORS, authentication, and role-based access control
+- **Data Persistence** with SQLite3 WAL mode for concurrent access
+- **Complete CRUD Operations** for students, courses, grades, fees, and reports
+- **PDF Report Generation** using ReportLab for academic reports and transcripts
+- **Modern UI** with vanilla JavaScript and CSS, featuring dashboard, user management, and academic management modules
+- **Database Seeding** with sample data and automated initialization on first run
+- **Security Features** including password hashing with bcrypt and user authentication
+
+---
+
+## App Screenshots
+
+<img src="images/login_page.png" width="300"/>
+<img src="images/admin_dashboard.png" width="300"/>
+<img src="images/fee_management.png" width="300"/>
+<img src="images/student_profile.png" width="300"/>
+<img src="images/reports.png" width="300"/>
 
 ---
 
@@ -14,6 +35,7 @@ Educore Lite is a high-performance, modern ERP solution for small to medium-size
 
 ---
 
+<!--
 ## One-Click Setup (Recommended)
 
 Educore Lite features automated bootstrap scripts that handle environment creation, dependency installation, and database initialization.
@@ -37,6 +59,8 @@ Educore Lite features automated bootstrap scripts that handle environment creati
 ## Manual Setup (Developer Mode)
 
 If you prefer to set up the environment manually, follow these steps:
+
+-->
 
 ### 1. Backend Setup (Python)
 Navigate to the `backend/` directory:
@@ -100,11 +124,11 @@ The system is automatically seeded with a System Administrator account on first 
 ## Documentation
 
 For a deep dive into the software functionality and technical architecture, please refer to the `documentation/` directory:
-- [Software User Manual](file:///c:/My%20Work/Coding%20Projects/ERP%20System/ERP%20Project/educore-lite/documentation/SOFTWARE_MANUAL.md)
-- [Technical Architecture Guide](file:///c:/My%20Work/Coding%20Projects/ERP%20System/ERP%20Project/educore-lite/documentation/TECHNICAL_GUIDE.md)
+- [Software User Manual](documentation/SOFTWARE_MANUAL.md)
+- [Technical Architecture Guide](documentation/TECHNICAL_GUIDE.md)
 
 ---
 
-Developed by **Benjamin Mapesa** as a practice project for learning Using Electron for Desktop Applications
+Developed by **Benjamin Mapesa** as a learning project exploring Electron desktop application development and Flask backend architecture.
 
 
