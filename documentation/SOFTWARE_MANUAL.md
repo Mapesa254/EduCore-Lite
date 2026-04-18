@@ -1,4 +1,4 @@
-# educore Lite: Software User Manual
+# Educore Lite: Software User Manual
 
 ## 1. Introduction
 
