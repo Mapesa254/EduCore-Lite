@@ -17,11 +17,15 @@ This is my practice project built to learn **Electron for Desktop Applications**
 
 ## App Screenshots
 
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+
 <img src="images/login_page.png" width="300"/>
 <img src="images/admin_dashboard.png" width="300"/>
 <img src="images/fee_management.png" width="300"/>
-<img src="images/student_profile.png" width="300"/>
-<img src="images/reports.png" width="300"/>
+<img src="images/reports.png" width="350"/>
+<img src="images/student_profile.png" width="600"/>
+
+</div>
 
 ---
 
